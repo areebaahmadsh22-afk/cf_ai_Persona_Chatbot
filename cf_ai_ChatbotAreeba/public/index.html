@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My AI App</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/style.css" />
+
+  <!-- Markdown + Syntax Highlighting -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css"
+  />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+
+<body>
+  <div id="chat-container">
+    <!-- Header -->
+    <div class="header">
+      <h1>Cloudflare AI Assistant</h1>
+      <div class="header-controls">
+        <select id="persona-select">
+            <option value="Helpful Assistant">🤖 Helpful Assistant</option>
+			<option value="Sarcastic Teenager">😒 Sarcastic Teenager</option>
+			<option value="Shakespearean Poet">🎭 Shakespearean Poet</option>
+        </select>
+        <span class="subtitle">by Areeba</span>
+      </div>
+    </div>
+
+    <!-- Chat Messages -->
+    <div id="chat-window"></div>
+
+    <!-- Input Section -->
+    <div id="input-area">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Type your message here..."
+      />
+      <button id="send-btn" title="Send">&#9658;</button>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">Made with ❤️ using Cloudflare AI</div>
+  </div>
+
+  <!-- Main Script -->
+  <script src="/script.js"></script>
+</body>
+</html>

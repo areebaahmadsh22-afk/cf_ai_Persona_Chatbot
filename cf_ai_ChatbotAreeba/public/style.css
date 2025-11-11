@@ -1,0 +1,226 @@
+/* === GLOBAL VARIABLES === */
+:root {
+  --font-main: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* === BASE LAYOUT === */
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: all 0.4s ease-in-out;
+}
+
+/* === CHAT CONTAINER === */
+#chat-container {
+  width: 90%;
+  max-width: 800px;
+  height: 90vh;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: all 0.4s ease-in-out;
+}
+
+/* === HEADER === */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 2px solid;
+  transition: all 0.4s ease-in-out;
+}
+.header h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  transition: color 0.4s;
+}
+.header .subtitle {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* Dropdown */
+#persona-select {
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: all 0.4s ease-in-out;
+}
+
+/* === CHAT WINDOW === */
+#chat-window {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+/* === MESSAGE BUBBLES === */
+.message {
+  margin-bottom: 1rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 18px;
+  max-width: 80%;
+  line-height: 1.5;
+  transition: all 0.4s ease-in-out;
+  background: #a9a9a9;
+}
+.user {
+  align-self: flex-end;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+}
+.ai {
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+  white-space: pre-wrap;
+}
+
+/* === INPUT AREA === */
+#input-area {
+  display: flex;
+  padding: 1rem;
+  border-top: 2px solid;
+  transition: all 0.4s ease-in-out;
+}
+#user-input {
+  flex-grow: 1;
+  border-radius: 20px;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.4s ease-in-out;
+}
+#send-btn {
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  margin-left: 1rem;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease-in-out;
+}
+
+/* === SCROLLBAR === */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { opacity: 0.9; }
+
+
+
+/* 😒 SARCASTIC TEENAGER — Skater Pink + Black */
+body.theme-teenager {
+  background: radial-gradient(circle at top left, #77135b, #000);
+  color: #ff66cc;
+  font-family: 'Comic Sans MS', cursive;
+  background-size: 300px, auto;
+}
+body.theme-teenager #chat-container {
+  background: #1a1a1a;
+  border: 2px solid #ff66cc;
+  box-shadow: 0 0 25px rgba(255, 102, 204, 0.4);
+}
+body.theme-teenager .header {
+  border-color: #ff66cc;
+}
+body.theme-teenager .header h1 {
+  color: #ff66cc;
+}
+body.theme-teenager #persona-select {
+  background: #222;
+  color: #ff99ff;
+  border: 2px solid #ff66cc;
+  box-shadow: 0 0 8px rgba(255, 102, 204, 0.6);
+}
+body.theme-teenager .message.user {
+  background: #ff66cc;
+  color: #000;
+}
+body.theme-teenager .message.ai {
+  background: #333;
+  color: #ff99ff;
+}
+body.theme-teenager #user-input {
+  border: 2px solid #ff66cc;
+  background: #222;
+  color: #ffccff;
+}
+body.theme-teenager #send-btn {
+  background: #ff66cc;
+  color: #000;
+  box-shadow: 0 0 10px rgba(255, 102, 204, 0.6);
+}
+body.theme-teenager ::-webkit-scrollbar-thumb {
+  background: #ff66cc;
+}
+
+/* 🎭 SHAKESPEAREAN POET — Lemon Yellow + Neon Orange + Floral */
+
+/* 🎭 Shakespearean Poet — Floral Parchment Theme */
+body.theme-shakespeare {
+  background-color: #f8f3e7; /* soft parchment */
+  color: #3e2c1c; /* dark ink */
+  font-family: 'Garamond', serif;
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  background-size: 200px;
+}
+
+body.theme-shakespeare #chat-container {
+  background-color: rgba(240, 231, 216, 0.95); /* slightly darker parchment */
+  border: 3px solid #b48a60; /* antique gold/bronze border */
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(180, 138, 96, 0.3);
+}
+
+body.theme-shakespeare .message.user {
+  background-color: #d9c5a0; /* warm golden-brown */
+  color: #3e2c1c;
+  border: 1px solid #b48a60;
+  box-shadow: 0 0 8px rgba(180, 138, 96, 0.5);
+}
+
+body.theme-shakespeare .message.ai {
+  background-color: #f6f0e3; /* light parchment for AI */
+  color: #3e2c1c;
+  border: 1px solid #b48a60;
+  box-shadow: 0 0 6px rgba(180, 138, 96, 0.3);
+}
+
+body.theme-shakespeare #user-input {
+  border: 2px solid #b48a60;
+  background-color: #fdf6e3; /* input area parchment-like */
+  color: #3e2c1c;
+  box-shadow: 0 0 8px rgba(180, 138, 96, 0.4);
+}
+
+body.theme-shakespeare #send-btn {
+  background-color: #b48a60; /* bronze/neon accent */
+  color: #fff8e1;
+  box-shadow: 0 0 10px rgba(180, 138, 96, 0.5);
+}
+
+/* Dropdown menu styling for poet persona */
+body.theme-shakespeare #persona-select {
+  background-color: #f6f0e3;
+  border: 2px solid #b48a60;
+  color: #3e2c1c;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+body.theme-shakespeare #persona-select:focus {
+  border-color: #a67c4f;
+}

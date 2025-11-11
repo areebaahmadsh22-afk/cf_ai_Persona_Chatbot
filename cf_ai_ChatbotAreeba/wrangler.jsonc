@@ -1,0 +1,13 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "my-ai-app",
+	"main": "src/index.js",
+	"compatibility_date": "2025-11-11",
+	"assets": {
+		"binding": "ASSETS",
+		"directory": "./public"
+	},
+	"ai": {
+		"binding": "AI"
+	}
+}
